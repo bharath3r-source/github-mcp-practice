@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.4 on win32)" generated="2026-05-21T12:16:52.640836" rpa="false" schemaversion="5">
+<suite id="s1" name="Github Mcp Practice" source="D:\github mcp practice">
+<suite id="s1-s1" name="Tests" source="D:\github mcp practice\tests">
+<suite id="s1-s1-s1" name="Search" source="D:\github mcp practice\tests\search.robot">
+<kw name="Prepare Browser" owner="common" type="SETUP">
+<kw name="Ensure ChromeDriver Exists" owner="common">
+<kw name="File Should Exist" owner="OperatingSystem">
+<msg time="2026-05-21T12:16:52.937836" level="FAIL">File 'D:\github mcp practice\tests\libs\chromedriver.exe' does not exist.</msg>
+<arg>${CHROMEDRIVER}</arg>
+<doc>Fails unless the given ``path`` points to an existing file.</doc>
+<status status="FAIL" start="2026-05-21T12:16:52.937836" elapsed="0.005159">File 'D:\github mcp practice\tests\libs\chromedriver.exe' does not exist.</status>
+</kw>
+<doc>Fail early if local chromedriver is missing.</doc>
+<status status="FAIL" start="2026-05-21T12:16:52.936838" elapsed="0.006157">File 'D:\github mcp practice\tests\libs\chromedriver.exe' does not exist.</status>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<arg>${BASE_URL}</arg>
+<arg>Chrome</arg>
+<arg>executable_path=${CHROMEDRIVER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="NOT RUN" start="2026-05-21T12:16:52.942995" elapsed="0.000994"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="NOT RUN" start="2026-05-21T12:16:52.943989" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-05-21T12:16:52.936838" elapsed="0.007151">File 'D:\github mcp practice\tests\libs\chromedriver.exe' does not exist.</status>
+</kw>
+<test id="s1-s1-s1-t1" name="Open Rahul Shetty Academy Homepage" line="7">
+<doc>Open the homepage and verify the title contains "Rahul"</doc>
+<status status="FAIL" start="2026-05-21T12:16:52.943989" elapsed="0.003989">Parent suite setup failed:
+File 'D:\github mcp practice\tests\libs\chromedriver.exe' does not exist.</status>
+</test>
+<kw name="Close Browser" owner="common" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-05-21T12:16:52.960978" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-05-21T12:16:52.959948" elapsed="0.001030"/>
+</kw>
+<status status="FAIL" start="2026-05-21T12:16:52.741995" elapsed="0.218983">Suite setup failed:
+File 'D:\github mcp practice\tests\libs\chromedriver.exe' does not exist.</status>
+</suite>
+<status status="FAIL" start="2026-05-21T12:16:52.736582" elapsed="0.238703"/>
+</suite>
+<status status="FAIL" start="2026-05-21T12:16:52.661779" elapsed="0.325097"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Github Mcp Practice" id="s1" pass="0" fail="1" skip="0">Github Mcp Practice</stat>
+<stat name="Tests" id="s1-s1" pass="0" fail="1" skip="0">Github Mcp Practice.Tests</stat>
+<stat name="Search" id="s1-s1-s1" pass="0" fail="1" skip="0">Github Mcp Practice.Tests.Search</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
